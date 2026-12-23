@@ -34,11 +34,6 @@
 
 ---
 
-### 📈 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=DemaBadah2003&show_icons=true&theme=radical)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DemaBadah2003&layout=compact&theme=radical)
-
----
 
 ### 📫 Reach Me
 - 📩 Email: [demabadah4@gmail.com](mailto:demabadah4@gmail.com)
